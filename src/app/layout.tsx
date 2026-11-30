@@ -13,6 +13,12 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains" }
 export const metadata: Metadata = {
   title: { default: "Nexus AI", template: "%s | Nexus AI" },
   description: "Asisten AI dengan tiga mode berpikir dalam antarmuka kaca cair.",
+  manifest: "/manifest.json",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "black-translucent",
+    title: "Nexus AI",
+  },
 };
 
 export const viewport: Viewport = {
