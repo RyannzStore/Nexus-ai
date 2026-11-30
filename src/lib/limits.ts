@@ -1,8 +1,8 @@
 /** Batas input yang dipakai bersama client dan server. */
 export const LIMITS = {
-  messageChars: 8000,
+  messageChars: 50000,
   attachmentCount: 3,
-  attachmentTotalChars: 8000,
+  attachmentTotalChars: 100000,
   attachmentBytes: 10 * 1024 * 1024,
   titleChars: 80,
   nameChars: 60,
