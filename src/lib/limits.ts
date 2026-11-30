@@ -3,7 +3,7 @@ export const LIMITS = {
   messageChars: 8000,
   attachmentCount: 3,
   attachmentTotalChars: 8000,
-  attachmentBytes: 64 * 1024,
+  attachmentBytes: 10 * 1024 * 1024,
   titleChars: 80,
   nameChars: 60,
   instructionChars: 600,
@@ -17,6 +17,7 @@ export const ATTACHMENT_EXTENSIONS = [
   "txt", "md", "csv", "json", "xml", "yaml", "yml", "toml", "log", "sql",
   "js", "jsx", "mjs", "ts", "tsx", "html", "css", "py", "java", "kt", "c", "h",
   "cpp", "cs", "go", "rs", "php", "rb", "sh", "dart", "swift", "prisma",
+  "pdf", "docx",
 ] as const;
 
 export function isAllowedAttachment(name: string): boolean {

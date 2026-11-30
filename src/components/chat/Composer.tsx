@@ -78,7 +78,7 @@ export function Composer({ draft, onChange, onSend, onStop, streaming, blocked, 
       )}
       <div className="composer-row">
         <input ref={picker} type="file" multiple hidden accept={ACCEPT} onChange={addFiles} />
-        <button type="button" className="icon-btn !h-11 !w-11" aria-label="Lampirkan file teks atau kode" title="Lampirkan file teks atau kode" disabled={draft.files.length >= LIMITS.attachmentCount} onClick={() => picker.current?.click()}>
+        <button type="button" className="icon-btn !h-11 !w-11" aria-label="Lampirkan file (PDF, DOCX, teks, kode)" title="Lampirkan file (PDF, DOCX, teks, kode)" disabled={draft.files.length >= LIMITS.attachmentCount} onClick={() => picker.current?.click()}>
           <Paperclip size={19} />
         </button>
         <textarea
